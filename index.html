@@ -250,9 +250,9 @@ function info(k){
  if(!I){el.innerHTML="";return}
  function ul(a){return '<ul>'+a.map(function(x){return '<li>'+x+'</li>'}).join("")+'</ul>'}
  el.innerHTML='<div class="ib-t">Conoce tu examen</div><p class="pt">Información general de ejemplo para la maqueta. Tu centro puede tener indicaciones propias.</p>'+
- '<div class="ib a"><h3><span aria-hidden="true">🔍</span>En qué consiste</h3>'+ul(I.what)+'</div>'+
+ '<div class="ib a"><h3><span aria-hidden="true">🔍</span>¿En qué consiste?</h3>'+ul(I.what)+'</div>'+
  '<div class="ib b"><h3><span aria-hidden="true">❓</span>Por qué te piden la preparación</h3>'+ul(I.why)+'</div>'+
- '<div class="ib c"><h3><span aria-hidden="true">🧭</span>Cómo funciona</h3>'+ul(I.how)+'<div class="heads" role="note"><span aria-hidden="true">'+I.al[0]+'</span><span>'+I.al[1]+'</span></div></div>';
+ '<div class="ib c"><h3><span aria-hidden="true">🧭</span>¿Cómo funciona?</h3>'+ul(I.how)+'<div class="heads" role="note"><span aria-hidden="true">'+I.al[0]+'</span><span>'+I.al[1]+'</span></div></div>';
 }
 var CH={
  lab:["Cumplí el ayuno de 8 a 12 horas.","Solo tomé agua sola.","Consulté a mi equipo tratante por mis medicamentos (no los cambié por mi cuenta)."],
